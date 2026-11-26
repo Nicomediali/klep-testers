@@ -214,5 +214,75 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "zeynep",
+    "platform": "android",
+    "klep_role": "student",
+    "profile": "6. sınıf öğrencisi, 11 yaşında. Telefonu annesinden kalma, küçük ekran. Okumayı sever ama uzun metinlerde sıkılır, düğmelere hızlı basar.",
+    "goal": "Öğrenci olarak giriş yap, izin adımlarını geç, öğrenme yolunda bir dersi bitir ve kazandığı KP ile rozetleri bul.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"name": "Küçük telefon, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "ayse",
+    "platform": "android",
+    "klep_role": "parent",
+    "profile": "Veli, 42 yaşında, öğretmen. Telefonu iyi kullanır ama yazıyı büyük okur. Çocuğunun ne kadar çalıştığını ve ekran süresini merak ediyor.",
+    "goal": "Veli olarak giriş yap, KLEP Aile panelinde öğrencinin bu haftaki çalışmasını ve ekran süresini bul, bildirim ve ödül ayarlarını incele.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"name": "Pixel 7, Android 14, büyük yazı", "profile": "pixel_7", "android_api": 34, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "elif",
+    "platform": "ios",
+    "klep_role": "student",
+    "profile": "8. sınıf öğrencisi, LGS'ye hazırlanıyor, 14 yaşında. Hızlı ilerlemek ister, açıklamaları atlar.",
+    "goal": "Öğrenci olarak giriş yap, bir soru setini bitir, sonra istatistiklerde gelişimini bul.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "hakan",
+    "platform": "ios",
+    "klep_role": "parent",
+    "profile": "Veli, 47 yaşında, esnaf. Telefonu temel düzeyde kullanır, karanlık mod açık.",
+    "goal": "Veli olarak giriş yap, öğrencinin bugünkü durumunu ve bekleyen istekleri bul.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "extra-large", "theme": "dark"}
+  },
+  {
+    "id": "deniz",
+    "platform": "ios",
+    "klep_role": "student",
+    "profile": "7. sınıf öğrencisi, 13 yaşında. Ailenin ortak iPad'ini kullanıyor, ekranı yatay tutmayı seviyor.",
+    "goal": "iPad'de öğrenci olarak giriş yap, öğrenme yolunda bir dersi bitir ve büyük ekranda boş kalan ya da gerilmiş alanları bildir.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "large", "theme": "light"}
+  },
+  {
+    "id": "selin",
+    "platform": "ios",
+    "klep_role": "parent",
+    "profile": "Veli, 39 yaşında, hemşire. Akşamları iPad mini'den çocuğunu takip ediyor, karanlık mod açık.",
+    "goal": "iPad'de veli olarak giriş yap, KLEP Aile panelinde öğrencinin haftalık durumunu ve bekleyen istekleri bul; düzenin tablete uyup uymadığını değerlendir.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "dark"}
+  },
+  {
+    "id": "kerem",
+    "platform": "android",
+    "klep_role": "student",
+    "profile": "5. sınıf öğrencisi, 10 yaşında. Evdeki Android tableti kullanıyor, okuması yavaş.",
+    "goal": "Tablette öğrenci olarak giriş yap, izin adımlarını geç, bir dersi bitir ve büyük ekranda bozulan düzenleri bildir.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
   }
 ]

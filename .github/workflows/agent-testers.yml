@@ -325,6 +325,7 @@ jobs:
           MODEL: ${{ inputs.model }}
           LLM_BASE_URL: ${{ inputs.llm_base_url }}
           LLM_API_KEY: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.LLM_API_KEY || '' }}
+          KLEP_TEST_ACCOUNTS: ${{ secrets.KLEP_TEST_ACCOUNTS }}   # KLEP: persona -> test hesabı (scripts/android/klep_prepare.sh)
           BLOCK_HOSTS: ${{ inputs.block_hosts }}
           RECORD_VIDEO: ${{ inputs.record_video }}
           REPLAY_PATH: ${{ inputs.replay_path }}
