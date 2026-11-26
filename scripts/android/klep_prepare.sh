@@ -6,7 +6,7 @@
 #    her çalıştırmada yeni emülatör açılsa da sunucu aynı cihazı görür, "yeni cihaz onayı" çıkmaz.
 set -uo pipefail
 [ "${APP_ID:-}" = com.klepapp.android ] || exit 0
-DEV=$(python3 scripts/klep_account.py)
+DEV=$(python3 scripts/klep_account.py) || exit 3
 adb root >/dev/null 2>&1; sleep 3; adb wait-for-device
 D=/data/data/$APP_ID
 U=$(adb shell stat -c %u "$D" | tr -d '\r')

@@ -48,6 +48,8 @@ if acc:
         pd = personas.get(account) or personas.get(persona, {})
         print("KLEP rol kaydı:", ensure_role(acc, pd.get("name", account.capitalize()).split()[0], int(pd.get("grade", 6))), file=sys.stderr)
     except Exception as e:
-        print("KLEP rol kaydı denenemedi:", type(e).__name__, getattr(e, "code", ""), file=sys.stderr)
+        print("KLEP giriş ön kontrolü BAŞARISIZ:", type(e).__name__, getattr(e, "code", ""),
+              "-> ajan çalıştırılmıyor (Claude kullanımı harcanmasın)", file=sys.stderr)
+        sys.exit(3)
 print("KLEP test hesabı:", "hazır" if acc else "yok (agent kayıt ekranını inceleyecek)", file=sys.stderr)
 print(uuid.uuid5(uuid.NAMESPACE_URL, "klep-agent-" + account))
