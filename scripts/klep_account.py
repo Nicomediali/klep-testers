@@ -25,8 +25,15 @@ def ensure_role(acc, name, grade):
     cur = cur[0] if isinstance(cur, list) and cur else (cur or {})
     if (cur.get("role") or "") == "":
         role = acc.get("role", "student")
-        _post("/rest/v1/rpc/klep_register_role_v17",
-              {"p_role": role, "p_grade": grade if role == "student" else None, "p_name": name}, tok)
+        try:
+            _post("/rest/v1/rpc/klep_register_role_v17",
+                  {"p_role": role, "p_grade": grade if role == "student" else None, "p_name": name}, tok)
+        except Exception:
+            pass  # aynı anda başka bir tur kaydetmiş olabilir: aşağıda yeniden kontrol edilir
+        cur = _post("/rest/v1/rpc/klep_account_role_v17", {}, tok)
+        cur = cur[0] if isinstance(cur, list) and cur else (cur or {})
+        if (cur.get("role") or "") != role:
+            raise RuntimeError("rol kaydı oluşmadı")
         return "oluşturuldu (" + role + ")"
     return "zaten var (" + cur.get("role") + ")"
 
