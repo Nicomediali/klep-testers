@@ -8,3 +8,6 @@ demo-app/ios/
 demo-app/.expo/
 .DS_Store
 __pycache__/
+
+# KLEP: persona test hesabı (çalışma anında yazılır)
+klep_hesap.json
